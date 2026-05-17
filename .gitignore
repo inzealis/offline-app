@@ -1,19 +1,32 @@
 ```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
 # Dependencies
-node_modules/
+vendor/
 
-# Build outputs
-dist/
-build/
-coverage/
-htmlcov/
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 
-# Environment variables
+# Environment
 .env
 .env.local
-.env.*
+*.env.*
 
-# Python specific
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Python
 __pycache__/
 *.pyc
 *.pyo
@@ -25,31 +38,43 @@ venv/
 pip-log.txt
 pip-delete-this-directory.txt
 .tox/
-.coverage
-.coverage.*
-.cache
-nosetests.xml
-coverage.xml
-*.cover
-*.log
-*.tmp
-*.swp
-*.swo
+.coverage*
+.nox/
+.pytest_cache/
+.mypy_cache/
+
+# Go
+*.a
+*.o
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+coverage.out
+go.sum
+go.mod.backup
+glide.lock
+Gopkg.lock
+Pipfile.lock
+*.mod
+*.mod.backup
+*.sum
+*.sum.backup
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Build directories
+dist/
+build/
+target/
+release/
+debug/
 .DS_Store
 Thumbs.db
-
-# IDE
-.vscode/
-.idea/
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# Pytest
-.pytest_cache/
-
-# Vite specific
-!.gitignore
 ```
