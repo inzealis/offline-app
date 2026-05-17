@@ -29,14 +29,17 @@ export default defineConfig({
       workbox: {
         globPatterns: ['**/*.{js,css,html,ico,png,svg}'],
         runtimeCaching: [{
-          urlPattern: /^https:\/\/api\.example\.com\/.*/i,
-          handler: 'NetworkFirst',
+          urlPattern: /^https?:\/\/.*\/api\/.*/i,
+          handler: 'NetworkOnly',
           options: {
             cacheName: 'api-cache',
             expiration: { maxEntries: 10, maxAgeSeconds: 86400 },
             cacheableResponse: { statuses: [0, 200] }
           }
         }]
+      },
+      devOptions: {
+        enabled: true
       }
     })
   ],
